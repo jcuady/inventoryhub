@@ -1,0 +1,19 @@
+{
+  "name": "inventoryhub",
+  "version": "1.0.0",
+  "description": "Full-stack InventoryHub — frontend/backend integration optimized with Microsoft Copilot",
+  "main": "server/start.js",
+  "scripts": {
+    "start": "node server/start.js",
+    "dev": "node --watch server/start.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": ["inventory", "fullstack", "express", "copilot"],
+  "author": "jcuady",
+  "license": "MIT",
+  "dependencies": {
+    "compression": "^1.7.5",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
